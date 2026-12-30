@@ -11,8 +11,8 @@
 
 I'm a passionate developer focused on building modern web applications with cutting-edge technologies. With expertise in both frontend and backend development, I create seamless, user-friendly experiences that solve real-world problems.
 
-- 🔭 I'm currently working on **AI Agents**
-- 🌱 I'm currently learning **Agentic AI** with **Python**
+- 🔭 I'm currently working on **Agentic Workflows**
+- 🌱 I'm currently learning **Agentic AI**
 - 👯 I'm looking to collaborate on **open source projects**
 - 💬 Ask me about **React, Next.js, and full-stack development**
 
